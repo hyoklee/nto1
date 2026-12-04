@@ -72,3 +72,8 @@
 - `raw/function/hr.m`, `PRQ.m`, `visualize.m`. Read, not run.
 - The code uses a one-pass filter, a fixed threshold, `shift_h=2` and 0.67 Hz for SpO2, where the paper says zero phase, adaptive, GMT+3 and 1 Hz.
 - Page: [source-authors-code.md](source-authors-code.md).
+
+## [2026-12-03] lint | README types corrected in clio-core
+
+- The README next to the OMNI files in clio-core said every dataset is float64. Fixed on `dev` of hyoklee/core, commit `b74627590`: `t` int64 milliseconds, `v` and `vEng` float32, SpO2 int32, lead-off `la`, `ll`, `ra` as 0/1 flags.
+- Updated the limits list in [cae_web_zip_hdf5.md](cae_web_zip_hdf5.md).

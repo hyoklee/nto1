@@ -67,7 +67,7 @@ Telemetry: [`verify/results/telemetry.jsonl`](../verify/results/telemetry.jsonl)
 - **`clio_cae` returns before assimilation finishes.** A script must wait for the telemetry record of the file before reading from CTE.
 - **The runtime does not outlive its shell under WSL.** A runtime started by one `wsl.exe` call is gone when the call returns, with the CTE contents. Ingest and read in one shell session.
 - **A cached zip is revalidated, not trusted blindly.** A repeat ingestion still makes 3 ranged requests per zip.
-- **Doc fix for clio-core:** the README next to the OMNI files in clio-core says every dataset is `{N, 1}` float64. The files hold int64 time vectors, float32 channels and int32 SpO2 values ([source-zenodo-23168228.md](source-zenodo-23168228.md)).
+- **Doc fix for clio-core (done):** the README next to the OMNI files said every dataset is `{N, 1}` float64. The files hold int64 time vectors, float32 channels and int32 SpO2 values ([source-zenodo-23168228.md](source-zenodo-23168228.md)). Corrected on `dev` of the fork hyoklee/core in commit `b74627590` (2026-12-03), which also notes that the lead-off channels `la`, `ll`, `ra` hold 0/1 flags. Not yet in upstream iowarp/clio-core.
 
 No ingestion bug was found: every array matched.
 
