@@ -1,0 +1,16 @@
+# Session zips and extracted members (Zenodo 23168228, 15.4 GB; re-download, never commit)
+raw/*.zip
+raw/data/
+*.h5
+# copies of the authors' Variable.mat / PRQ.mat written by verify_session.py (re-derived by a run)
+verify/results/mat_h5/
+verify/results/mat_cte/
+# editor backups
+*~
+# python and runtime state
+__pycache__/
+*.pyc
+.clio/
+core.*
+# text extracted from raw/paper.pdf for searching (CC BY-NC-ND: keep local)
+raw/paper.txt

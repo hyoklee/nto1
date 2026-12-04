@@ -1,0 +1,98 @@
+=== 20230901 (1) 19:17:26
+h5 20230901: 19 arrays, 367.8 MB, load 0.27 s, compute 1.21 s
+[baseline] 20230901 fetch 104.761690103 s (255157985 B) total 111.813096124 s rc=0
+[runtime] starting (file tier)
+runtime up after 1s
+cte 20230901: 19 arrays, 367.8 MB, load 0.38 s, compute 1.24 s
+[clio] 20230901 ingest 46.152348726 s (stage 44s, 255225443 B, 12 req, assimilate 1221.45 ms) total 49.018134251 s rc=0
+=== finished 19:20:10
+h5 20230714: 24 arrays, 118.4 MB, load 0.11 s, compute 0.41 s
+cte 20230714: 24 arrays, 118.4 MB, load 0.17 s, compute 0.40 s
+cte 20230715: 24 arrays, 113.0 MB, load 0.20 s, compute 0.44 s
+h5 20230715: 24 arrays, 113.0 MB, load 0.10 s, compute 0.46 s
+h5 20230717: 24 arrays, 366.8 MB, load 0.17 s, compute 1.05 s
+cte 20230717: 24 arrays, 366.8 MB, load 0.43 s, compute 1.05 s
+cte 20230721: 24 arrays, 132.6 MB, load 0.19 s, compute 0.67 s
+h5 20230721: 24 arrays, 132.6 MB, load 0.09 s, compute 0.67 s
+h5 20230723: 24 arrays, 134.3 MB, load 0.09 s, compute 0.52 s
+cte 20230723: 24 arrays, 134.3 MB, load 0.21 s, compute 0.51 s
+cte 20230724: 24 arrays, 268.0 MB, load 0.38 s, compute 0.80 s
+h5 20230724: 24 arrays, 268.0 MB, load 0.13 s, compute 0.78 s
+h5 20230725: 24 arrays, 325.0 MB, load 0.13 s, compute 1.05 s
+cte 20230725: 24 arrays, 325.0 MB, load 0.42 s, compute 0.90 s
+cte 20230727: 24 arrays, 110.9 MB, load 0.16 s, compute 0.64 s
+h5 20230727: 24 arrays, 110.9 MB, load 0.09 s, compute 0.65 s
+h5 20230811: 24 arrays, 144.1 MB, load 0.09 s, compute 0.65 s
+cte 20230811: 24 arrays, 144.1 MB, load 0.21 s, compute 0.59 s
+cte 20230830: 24 arrays, 133.9 MB, load 0.19 s, compute 0.52 s
+h5 20230830: 24 arrays, 133.9 MB, load 0.08 s, compute 0.61 s
+h5 20230901: 19 arrays, 367.8 MB, load 0.16 s, compute 1.78 s
+cte 20230901: 19 arrays, 367.8 MB, load 0.69 s, compute 1.44 s
+cte 20230902: 24 arrays, 36.6 MB, load 0.09 s, compute 0.16 s
+h5 20230902: 24 arrays, 36.6 MB, load 0.05 s, compute 0.14 s
+h5 20230904: 24 arrays, 131.8 MB, load 0.10 s, compute 0.55 s
+cte 20230904: 24 arrays, 131.8 MB, load 0.22 s, compute 0.55 s
+cte 20230908: 24 arrays, 153.8 MB, load 0.24 s, compute 0.97 s
+h5 20230908: 24 arrays, 153.8 MB, load 0.09 s, compute 0.90 s
+h5 20230909: 24 arrays, 119.1 MB, load 0.07 s, compute 0.42 s
+cte 20230909: 24 arrays, 119.1 MB, load 0.24 s, compute 0.62 s
+cte 20230910: 24 arrays, 76.9 MB, load 0.15 s, compute 0.32 s
+h5 20230910: 24 arrays, 76.9 MB, load 0.07 s, compute 0.30 s
+h5 20230912: 24 arrays, 72.5 MB, load 0.07 s, compute 0.38 s
+cte 20230912: 24 arrays, 72.5 MB, load 0.13 s, compute 0.43 s
+cte 20230924: 24 arrays, 97.3 MB, load 0.21 s, compute 0.47 s
+h5 20230924: 24 arrays, 97.3 MB, load 0.08 s, compute 0.36 s
+h5 20230928: 24 arrays, 76.4 MB, load 0.06 s, compute 0.23 s
+cte 20230928: 24 arrays, 76.4 MB, load 0.14 s, compute 0.26 s
+cte 20230929: 24 arrays, 99.7 MB, load 0.19 s, compute 0.36 s
+h5 20230929: 24 arrays, 99.7 MB, load 0.08 s, compute 0.33 s
+h5 20231001: 24 arrays, 90.6 MB, load 0.08 s, compute 0.30 s
+cte 20231001: 24 arrays, 90.6 MB, load 0.16 s, compute 0.33 s
+cte 20231004: 24 arrays, 162.1 MB, load 0.30 s, compute 0.71 s
+h5 20231004: 24 arrays, 162.1 MB, load 0.09 s, compute 0.73 s
+h5 20231005: 24 arrays, 76.2 MB, load 0.06 s, compute 0.42 s
+cte 20231005: 24 arrays, 76.2 MB, load 0.15 s, compute 0.47 s
+cte 20231006: 24 arrays, 164.4 MB, load 0.26 s, compute 1.21 s
+h5 20231006: 24 arrays, 164.4 MB, load 0.11 s, compute 1.17 s
+h5 20231008: 24 arrays, 86.1 MB, load 0.08 s, compute 0.52 s
+cte 20231008: 24 arrays, 86.1 MB, load 0.17 s, compute 0.53 s
+cte 20231009: 24 arrays, 178.7 MB, load 0.29 s, compute 0.74 s
+h5 20231009: 24 arrays, 178.7 MB, load 0.09 s, compute 0.71 s
+h5 20231011: 24 arrays, 156.6 MB, load 0.12 s, compute 1.08 s
+cte 20231011: 24 arrays, 156.6 MB, load 0.24 s, compute 1.05 s
+cte 20231013: 24 arrays, 57.6 MB, load 0.12 s, compute 0.23 s
+h5 20231013: 24 arrays, 57.6 MB, load 0.06 s, compute 0.24 s
+h5 20231015: 24 arrays, 99.2 MB, load 0.08 s, compute 0.60 s
+cte 20231015: 24 arrays, 99.2 MB, load 0.19 s, compute 0.68 s
+cte 20231016: 24 arrays, 171.1 MB, load 0.30 s, compute 0.60 s
+h5 20231016: 24 arrays, 171.1 MB, load 0.09 s, compute 0.55 s
+h5 20231018: 24 arrays, 77.0 MB, load 0.06 s, compute 0.31 s
+cte 20231018: 24 arrays, 77.0 MB, load 0.17 s, compute 0.36 s
+cte 20231105: 24 arrays, 87.2 MB, load 0.16 s, compute 0.56 s
+h5 20231105: 24 arrays, 87.2 MB, load 0.08 s, compute 0.52 s
+h5 20231118: 24 arrays, 271.8 MB, load 0.18 s, compute 1.13 s
+cte 20231118: 24 arrays, 271.8 MB, load 0.41 s, compute 1.31 s
+cte 20231119: 24 arrays, 102.5 MB, load 0.19 s, compute 0.70 s
+h5 20231119: 24 arrays, 102.5 MB, load 0.09 s, compute 0.63 s
+h5 20231127: 24 arrays, 166.8 MB, load 0.12 s, compute 0.68 s
+cte 20231127: 24 arrays, 166.8 MB, load 0.34 s, compute 0.78 s
+cte 20231211: 24 arrays, 227.1 MB, load 0.32 s, compute 1.39 s
+h5 20231211: 24 arrays, 227.1 MB, load 0.12 s, compute 1.63 s
+h5 20231229: 24 arrays, 113.9 MB, load 0.07 s, compute 0.45 s
+cte 20231229: 24 arrays, 113.9 MB, load 0.19 s, compute 0.54 s
+cte 20231230: 24 arrays, 135.4 MB, load 0.23 s, compute 0.47 s
+h5 20231230: 24 arrays, 135.4 MB, load 0.09 s, compute 0.52 s
+h5 20231231: 24 arrays, 40.2 MB, load 0.05 s, compute 0.14 s
+cte 20231231: 24 arrays, 40.2 MB, load 0.10 s, compute 0.13 s
+cte 20240108: 24 arrays, 79.1 MB, load 0.14 s, compute 0.28 s
+h5 20240108: 24 arrays, 79.1 MB, load 0.07 s, compute 0.28 s
+h5 20240109: 24 arrays, 126.1 MB, load 0.12 s, compute 0.50 s
+cte 20240109: 24 arrays, 126.1 MB, load 0.23 s, compute 0.54 s
+cte 20240113: 24 arrays, 58.0 MB, load 0.12 s, compute 0.24 s
+h5 20240113: 24 arrays, 58.0 MB, load 0.06 s, compute 0.23 s
+=== finished 19:25:02
+total 6291468
+drwxr-xr-x 2 hyoklee hyoklee       4096 Dec  3 15:36 .
+drwxr-xr-x 9 hyoklee hyoklee       4096 Dec  3 15:40 ..
+-rw-r--r-- 1 hyoklee hyoklee 6442450944 Dec  3 19:22 cte_tier.dat_node0
+=== post_run finished 19:25:06

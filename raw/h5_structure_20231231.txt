@@ -1,0 +1,53 @@
+file: 20231231.h5
+root attribute _source = np.bytes_(b'lifepylib')
+root attribute _uuid = np.bytes_(b'a8d2d2e5-baaf-11ee-b0b4-502f9be78f2d')
+root attribute _version = np.bytes_(b'3.0')
+/ACCELEROMETER_3D/0x0268fd9f/t                                int64    shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/x/v                              float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/x/vEng                           float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/y/v                              float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/y/vEng                           float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/z/v                              float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ACCELEROMETER_3D/0x0268fd9f/z/vEng                           float32  shape=(363768, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/la/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/ll/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/ra/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/t                               int64    shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v1/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v2/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v3/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v4/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v5/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ECG_LEAD_OFF_8_CH/0x026ffffe/v6/vEng                         float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/l1/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/l1/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/l2/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/l2/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/t                          int64    shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v1/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v1/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v2/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v2/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v3/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v3/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v4/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v4/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v5/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v5/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v6/v                       float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/ELECTROCARDIOGRAM_8_CH/0x026ffffe/v6/vEng                    float32  shape=(1818838, 1) chunks=None compression=None attrs={}
+/RESPIRATION_3_CH/0x026fffff/abd/vEng                         float32  shape=(181884, 1) chunks=None compression=None attrs={}
+/RESPIRATION_3_CH/0x026fffff/t                                int64    shape=(181884, 1) chunks=None compression=None attrs={}
+/RESPIRATION_3_CH/0x026fffff/trx/vEng                         float32  shape=(181884, 1) chunks=None compression=None attrs={}
+/RESPIRATION_3_CH/0x026fffff/xif/vEng                         float32  shape=(181884, 1) chunks=None compression=None attrs={}
+/SPO2/0x0268fc4f/spo2_eng/vEng                                int32    shape=(1166, 1) chunks=None compression=None attrs={}
+/SPO2/0x0268fc4f/spo2_perfusion_eng/vEng                      int32    shape=(1166, 1) chunks=None compression=None attrs={}
+/SPO2/0x0268fc4f/spo2_quality_eng/vEng                        int32    shape=(1166, 1) chunks=None compression=None attrs={}
+/SPO2/0x0268fc4f/spo2_status_eng/vEng                         int32    shape=(1166, 1) chunks=None compression=None attrs={}
+/SPO2/0x0268fc4f/t                                            int64    shape=(1166, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x00000001/0/v                                   float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x00000001/0/vEng                                float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x00000001/t                                     int64    shape=(3637, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x0268fe4f/0/v                                   float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x0268fe4f/0/vEng                                float32  shape=(3637, 1) chunks=None compression=None attrs={}
+/TEMPERATURE/0x0268fe4f/t                                     int64    shape=(3637, 1) chunks=None compression=None attrs={}

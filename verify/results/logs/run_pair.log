@@ -1,0 +1,288 @@
+=== 20231231 (1) 15:40:35
+order: baseline clio
+h5 20231231: 24 arrays, 40.2 MB, load 0.08 s, compute 0.11 s
+[baseline] 20231231 fetch 33.068868741 s (115493288 B) total 35.209903161 s rc=0
+[runtime] starting (file tier)
+runtime up after 1s
+cte 20231231: 24 arrays, 40.2 MB, load 0.11 s, compute 0.12 s
+[clio] 20231231 ingest 54.138179504 s (stage 53s, 115560746 B, 10 req, assimilate 803.282 ms) total 55.286045041 s rc=0
+=== finished 15:42:09
+=== 20230714 (1) 15:42:32
+order: baseline clio
+h5 20230714: 24 arrays, 118.4 MB, load 0.15 s, compute 0.41 s
+[baseline] 20230714 fetch 416.592680524 s (339297594 B) total 420.197533687 s rc=0
+[runtime] starting (file tier)
+runtime up after 1s
+cte 20230714: 24 arrays, 118.4 MB, load 0.21 s, compute 0.41 s
+[clio] 20230714 ingest 86.375443226 s (stage 85s, 339365052 B, 14 req, assimilate 800.586 ms) total 88.127854165 s rc=0
+=== 20230715 (2) 15:51:03
+order: clio baseline
+cte 20230715: 24 arrays, 113.0 MB, load 0.16 s, compute 0.42 s
+[clio] 20230715 ingest 87.282106161 s (stage 86s, 324564831 B, 13 req, assimilate 703.518 ms) total 88.872800356 s rc=0
+h5 20230715: 24 arrays, 113.0 MB, load 0.10 s, compute 0.39 s
+[baseline] 20230715 fetch 330.342028626 s (324497373 B) total 334.087890518 s rc=0
+=== 20230717 (2) 15:58:06
+order: clio baseline
+cte 20230717: 24 arrays, 366.8 MB, load 0.39 s, compute 1.24 s
+[clio] 20230717 ingest 151.106427425 s (stage 149s, 874670914 B, 22 req, assimilate 1351.41 ms) total 154.177947189 s rc=0
+h5 20230717: 24 arrays, 366.8 MB, load 0.19 s, compute 1.15 s
+[baseline] 20230717 fetch 521.299545304 s (874603456 B) total 529.413756474 s rc=0
+=== 20230721 (2) 16:09:30
+order: clio baseline
+cte 20230721: 24 arrays, 132.6 MB, load 0.19 s, compute 0.66 s
+[clio] 20230721 ingest 87.207614733 s (stage 86s, 379661439 B, 14 req, assimilate 769.63 ms) total 89.134753841 s rc=0
+h5 20230721: 24 arrays, 132.6 MB, load 0.08 s, compute 0.61 s
+[baseline] 20230721 fetch 93.728662595 s (379593981 B) total 97.595724368 s rc=0
+=== 20230723 (2) 16:12:37
+order: clio baseline
+cte 20230723: 24 arrays, 134.3 MB, load 0.19 s, compute 0.44 s
+[clio] 20230723 ingest 67.282884008 s (stage 66s, 385030027 B, 14 req, assimilate 764.638 ms) total 69.028323243 s rc=0
+h5 20230723: 24 arrays, 134.3 MB, load 0.08 s, compute 0.45 s
+[baseline] 20230723 fetch 75.755765267 s (384962569 B) total 79.471703368 s rc=0
+=== 20230724 (2) 16:15:06
+order: clio baseline
+cte 20230724: 24 arrays, 268.0 MB, load 0.32 s, compute 0.76 s
+[clio] 20230724 ingest 119.101109231 s (stage 117s, 755494006 B, 20 req, assimilate 1148.33 ms) total 121.434717660 s rc=0
+h5 20230724: 24 arrays, 268.0 MB, load 0.16 s, compute 0.71 s
+[baseline] 20230724 fetch 374.312138686 s (755426548 B) total 381.025099662 s rc=0
+=== 20230725 (2) 16:23:28
+order: clio baseline
+cte 20230725: 24 arrays, 325.0 MB, load 0.47 s, compute 0.91 s
+[clio] 20230725 ingest 151.978177268 s (stage 150s, 780916037 B, 20 req, assimilate 1101.04 ms) total 154.859082219 s rc=0
+h5 20230725: 24 arrays, 325.0 MB, load 0.15 s, compute 1.03 s
+[baseline] 20230725 fetch 237.461708528 s (780848579 B) total 244.528142070 s rc=0
+=== 20230727 (2) 16:30:08
+order: clio baseline
+cte 20230727: 24 arrays, 110.9 MB, load 0.17 s, compute 0.52 s
+[clio] 20230727 ingest 84.053768017 s (stage 83s, 316140231 B, 13 req, assimilate 728.8 ms) total 85.822622164 s rc=0
+h5 20230727: 24 arrays, 110.9 MB, load 0.07 s, compute 0.56 s
+[baseline] 20230727 fetch 63.794625314 s (316072773 B) total 67.242582693 s rc=0
+=== 20230811 (2) 16:32:41
+order: clio baseline
+cte 20230811: 24 arrays, 144.1 MB, load 0.23 s, compute 0.53 s
+[clio] 20230811 ingest 85.255022582 s (stage 84s, 413192865 B, 15 req, assimilate 633.866 ms) total 87.285699878 s rc=0
+h5 20230811: 24 arrays, 144.1 MB, load 0.11 s, compute 0.60 s
+[baseline] 20230811 fetch 491.995041032 s (413125407 B) total 496.146990087 s rc=0
+=== 20230830 (2) 16:42:24
+order: clio baseline
+cte 20230830: 24 arrays, 133.9 MB, load 0.21 s, compute 0.51 s
+[clio] 20230830 ingest 89.662246439 s (stage 88s, 383829187 B, 14 req, assimilate 856.93 ms) total 91.620286599 s rc=0
+h5 20230830: 24 arrays, 133.9 MB, load 0.11 s, compute 0.53 s
+[baseline] 20230830 fetch 110.509136794 s (383761729 B) total 114.635586077 s rc=0
+=== 20230901 (2) 16:45:51
+order: clio baseline
+Traceback (most recent call last):
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 364, in <module>
+    main()
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 341, in main
+    metrics = compute(arrays)
+              ^^^^^^^^^^^^^^^
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 217, in compute
+    out["time"][mod] = tstats(arrays[mod + "/t"], NOMINAL_FS[mod])
+                              ~~~~~~^^^^^^^^^^^^
+KeyError: 'spo2/t'
+[clio] 20230901 ingest 82.851971904 s (stage 81s, 255225443 B, 12 req, assimilate 1048.65 ms) total 84.490717042 s rc=1
+[fail] clio 20230901
+Traceback (most recent call last):
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 364, in <module>
+    main()
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 341, in main
+    metrics = compute(arrays)
+              ^^^^^^^^^^^^^^^
+  File "/mnt/c/src/core/context-assimilation-engine/test/integration/zenodo_para_handcycling/verify/verify_session.py", line 217, in compute
+    out["time"][mod] = tstats(arrays[mod + "/t"], NOMINAL_FS[mod])
+                              ~~~~~~^^^^^^^^^^^^
+KeyError: 'spo2/t'
+[baseline] 20230901 fetch 77.434151016 s (255157985 B) total 81.845365726 s rc=1
+[fail] baseline 20230901
+=== 20230902 (2) 16:48:37
+order: clio baseline
+cte 20230902: 24 arrays, 36.6 MB, load 0.11 s, compute 0.11 s
+[clio] 20230902 ingest 37.941896697 s (stage 37s, 105147034 B, 10 req, assimilate 584.191 ms) total 39.130543794 s rc=0
+h5 20230902: 24 arrays, 36.6 MB, load 0.05 s, compute 0.12 s
+[baseline] 20230902 fetch 94.570891472 s (105079576 B) total 96.186798597 s rc=0
+=== 20230904 (2) 16:50:53
+order: clio baseline
+cte 20230904: 24 arrays, 131.8 MB, load 0.28 s, compute 0.44 s
+[clio] 20230904 ingest 88.051412523 s (stage 87s, 378128557 B, 14 req, assimilate 649.672 ms) total 90.003952069 s rc=0
+h5 20230904: 24 arrays, 131.8 MB, load 0.09 s, compute 0.48 s
+[baseline] 20230904 fetch 141.983786532 s (378061099 B) total 145.684499402 s rc=0
+=== 20230908 (2) 16:54:48
+order: clio baseline
+cte 20230908: 24 arrays, 153.8 MB, load 0.27 s, compute 0.74 s
+[clio] 20230908 ingest 91.958159789 s (stage 91s, 441217304 B, 15 req, assimilate 357.088 ms) total 94.121703789 s rc=0
+h5 20230908: 24 arrays, 153.8 MB, load 0.11 s, compute 0.91 s
+[baseline] 20230908 fetch 135.666159714 s (441149846 B) total 140.350311850 s rc=0
+=== 20230909 (2) 16:58:43
+order: clio baseline
+cte 20230909: 24 arrays, 119.1 MB, load 0.21 s, compute 0.44 s
+[clio] 20230909 ingest 89.147634593 s (stage 88s, 340587173 B, 14 req, assimilate 594.402 ms) total 90.938045324 s rc=0
+h5 20230909: 24 arrays, 119.1 MB, load 0.09 s, compute 0.40 s
+[baseline] 20230909 fetch 180.360936227 s (340519715 B) total 184.118606109 s rc=0
+=== 20230910 (2) 17:03:18
+order: clio baseline
+cte 20230910: 24 arrays, 76.9 MB, load 0.16 s, compute 0.29 s
+[clio] 20230910 ingest 73.425322107 s (stage 72s, 219508304 B, 12 req, assimilate 522.551 ms) total 75.069664609 s rc=0
+h5 20230910: 24 arrays, 76.9 MB, load 0.07 s, compute 0.25 s
+[baseline] 20230910 fetch 183.923629735 s (219440846 B) total 186.647205119 s rc=0
+=== 20230912 (2) 17:07:40
+order: clio baseline
+cte 20230912: 24 arrays, 72.5 MB, load 0.14 s, compute 0.31 s
+[clio] 20230912 ingest 71.255745773 s (stage 70s, 206981164 B, 12 req, assimilate 446.505 ms) total 72.734934783 s rc=0
+h5 20230912: 24 arrays, 72.5 MB, load 0.09 s, compute 0.40 s
+[baseline] 20230912 fetch 213.919387209 s (206913706 B) total 216.834936751 s rc=0
+=== 20230924 (2) 17:12:30
+order: clio baseline
+cte 20230924: 24 arrays, 97.3 MB, load 0.17 s, compute 0.33 s
+[clio] 20230924 ingest 48.888618763 s (stage 48s, 276604009 B, 13 req, assimilate 582.232 ms) total 50.519015669 s rc=0
+h5 20230924: 24 arrays, 97.3 MB, load 0.07 s, compute 0.36 s
+[baseline] 20230924 fetch 223.623201680 s (276536551 B) total 226.576422582 s rc=0
+=== 20230928 (2) 17:17:07
+order: clio baseline
+cte 20230928: 24 arrays, 76.4 MB, load 0.16 s, compute 0.19 s
+[clio] 20230928 ingest 84.972939618 s (stage 84s, 218003058 B, 12 req, assimilate 380.646 ms) total 86.536085210 s rc=0
+h5 20230928: 24 arrays, 76.4 MB, load 0.07 s, compute 0.23 s
+[baseline] 20230928 fetch 180.910686405 s (217935600 B) total 183.372253424 s rc=0
+=== 20230929 (2) 17:21:37
+order: clio baseline
+cte 20230929: 24 arrays, 99.7 MB, load 0.17 s, compute 0.27 s
+[clio] 20230929 ingest 89.511915952 s (stage 89s, 287361901 B, 13 req, assimilate 361.821 ms) total 91.146666389 s rc=0
+h5 20230929: 24 arrays, 99.7 MB, load 0.09 s, compute 0.29 s
+[baseline] 20230929 fetch 285.044399271 s (287294443 B) total 288.022087243 s rc=0
+=== 20231001 (2) 17:27:56
+order: clio baseline
+cte 20231001: 24 arrays, 90.6 MB, load 0.18 s, compute 0.28 s
+[clio] 20231001 ingest 87.224530852 s (stage 86s, 242940571 B, 12 req, assimilate 373.326 ms) total 88.798584388 s rc=0
+h5 20231001: 24 arrays, 90.6 MB, load 0.09 s, compute 0.28 s
+[baseline] 20231001 fetch 286.274982651 s (242873113 B) total 289.017730859 s rc=0
+=== 20231004 (2) 17:34:14
+order: clio baseline
+cte 20231004: 24 arrays, 162.1 MB, load 0.24 s, compute 0.58 s
+[clio] 20231004 ingest 90.878277147 s (stage 90s, 464957868 B, 15 req, assimilate 469.685 ms) total 92.920152351 s rc=0
+h5 20231004: 24 arrays, 162.1 MB, load 0.09 s, compute 0.54 s
+[baseline] 20231004 fetch 152.262452491 s (464890410 B) total 156.541307587 s rc=0
+=== 20231005 (2) 17:38:24
+order: clio baseline
+cte 20231005: 24 arrays, 76.2 MB, load 0.16 s, compute 0.41 s
+[clio] 20231005 ingest 80.494887303 s (stage 80s, 217472345 B, 12 req, assimilate 391.577 ms) total 82.213683872 s rc=0
+h5 20231005: 24 arrays, 76.2 MB, load 0.06 s, compute 0.38 s
+[baseline] 20231005 fetch 171.385687960 s (217404887 B) total 173.998689815 s rc=0
+=== 20231006 (2) 17:42:40
+order: clio baseline
+cte 20231006: 24 arrays, 164.4 MB, load 0.25 s, compute 1.00 s
+[clio] 20231006 ingest 96.189278604 s (stage 95s, 467290110 B, 15 req, assimilate 196.944 ms) total 98.642320389 s rc=0
+h5 20231006: 24 arrays, 164.4 MB, load 0.12 s, compute 1.05 s
+[baseline] 20231006 fetch 533.240994655 s (467222652 B) total 538.267754502 s rc=0
+=== 20231008 (2) 17:53:17
+order: clio baseline
+cte 20231008: 24 arrays, 86.1 MB, load 0.17 s, compute 0.45 s
+[clio] 20231008 ingest 86.253639950 s (stage 85s, 245220171 B, 12 req, assimilate 280.763 ms) total 88.092887456 s rc=0
+h5 20231008: 24 arrays, 86.1 MB, load 0.07 s, compute 0.38 s
+[baseline] 20231008 fetch 94.733503152 s (245152713 B) total 97.548976863 s rc=0
+=== 20231009 (2) 17:56:23
+order: clio baseline
+cte 20231009: 24 arrays, 178.7 MB, load 0.36 s, compute 0.61 s
+[clio] 20231009 ingest 94.912506297 s (stage 94s, 510510050 B, 16 req, assimilate 428.165 ms) total 97.189717048 s rc=0
+h5 20231009: 24 arrays, 178.7 MB, load 0.16 s, compute 0.70 s
+[baseline] 20231009 fetch 595.422429139 s (510442592 B) total 600.395731826 s rc=0
+=== 20231011 (2) 18:08:01
+order: clio baseline
+cte 20231011: 24 arrays, 156.6 MB, load 0.27 s, compute 0.95 s
+[clio] 20231011 ingest 98.008722497 s (stage 97s, 449671903 B, 15 req, assimilate 306.251 ms) total 100.690718106 s rc=0
+h5 20231011: 24 arrays, 156.6 MB, load 0.10 s, compute 0.83 s
+[baseline] 20231011 fetch 374.987497480 s (449604445 B) total 379.901084986 s rc=0
+=== 20231013 (2) 18:16:01
+order: clio baseline
+cte 20231013: 24 arrays, 57.6 MB, load 0.14 s, compute 0.18 s
+[clio] 20231013 ingest 86.453894271 s (stage 86s, 165746859 B, 11 req, assimilate 137.353 ms) total 87.997352816 s rc=0
+h5 20231013: 24 arrays, 57.6 MB, load 0.05 s, compute 0.21 s
+[baseline] 20231013 fetch 196.839768626 s (165679401 B) total 199.047504225 s rc=0
+=== 20231015 (2) 18:20:48
+order: clio baseline
+cte 20231015: 24 arrays, 99.2 MB, load 0.17 s, compute 0.54 s
+[clio] 20231015 ingest 83.094254630 s (stage 82s, 282252023 B, 13 req, assimilate 271.789 ms) total 85.002703224 s rc=0
+h5 20231015: 24 arrays, 99.2 MB, load 0.08 s, compute 0.53 s
+[baseline] 20231015 fetch 201.920562237 s (282184565 B) total 205.438786024 s rc=0
+=== 20231016 (2) 18:25:39
+order: clio baseline
+cte 20231016: 24 arrays, 171.1 MB, load 0.24 s, compute 0.50 s
+[clio] 20231016 ingest 92.806699328 s (stage 92s, 491057802 B, 16 req, assimilate 327.818 ms) total 94.858794302 s rc=0
+h5 20231016: 24 arrays, 171.1 MB, load 0.12 s, compute 0.52 s
+[baseline] 20231016 fetch 134.102845497 s (490990344 B) total 138.863742329 s rc=0
+=== 20231018 (2) 18:29:33
+order: clio baseline
+cte 20231018: 24 arrays, 77.0 MB, load 0.16 s, compute 0.24 s
+[clio] 20231018 ingest 87.461219413 s (stage 86s, 219247518 B, 12 req, assimilate 437.364 ms) total 89.102591072 s rc=0
+h5 20231018: 24 arrays, 77.0 MB, load 0.08 s, compute 0.29 s
+[baseline] 20231018 fetch 99.562643336 s (219180060 B) total 102.486813115 s rc=0
+=== 20231105 (2) 18:32:45
+order: clio baseline
+cte 20231105: 24 arrays, 87.2 MB, load 0.18 s, compute 0.45 s
+[clio] 20231105 ingest 90.192611127 s (stage 89s, 248572554 B, 12 req, assimilate 307.558 ms) total 92.045771138 s rc=0
+h5 20231105: 24 arrays, 87.2 MB, load 0.13 s, compute 0.57 s
+[baseline] 20231105 fetch 82.345828971 s (248505096 B) total 85.521462411 s rc=0
+=== 20231118 (2) 18:35:42
+order: clio baseline
+cte 20231118: 24 arrays, 271.8 MB, load 0.54 s, compute 1.41 s
+[clio] 20231118 ingest 166.070352894 s (stage 165s, 750143766 B, 20 req, assimilate 743.992 ms) total 170.271737169 s rc=0
+h5 20231118: 24 arrays, 271.8 MB, load 0.16 s, compute 1.08 s
+[baseline] 20231118 fetch 229.453601377 s (750076308 B) total 236.415913669 s rc=0
+=== 20231119 (2) 18:42:29
+order: clio baseline
+cte 20231119: 24 arrays, 102.5 MB, load 0.18 s, compute 0.62 s
+[clio] 20231119 ingest 88.914043231 s (stage 88s, 291643400 B, 13 req, assimilate 258.752 ms) total 91.145588549 s rc=0
+h5 20231119: 24 arrays, 102.5 MB, load 0.10 s, compute 0.61 s
+[baseline] 20231119 fetch 187.999387286 s (291575942 B) total 191.869010912 s rc=0
+=== 20231127 (2) 18:47:12
+order: clio baseline
+cte 20231127: 24 arrays, 166.8 MB, load 0.30 s, compute 0.78 s
+[clio] 20231127 ingest 75.311642814 s (stage 74s, 476410223 B, 16 req, assimilate 401.366 ms) total 78.388450828 s rc=0
+h5 20231127: 24 arrays, 166.8 MB, load 0.12 s, compute 0.61 s
+[baseline] 20231127 fetch 217.699006834 s (476342765 B) total 222.659059700 s rc=0
+=== 20231211 (2) 18:52:13
+order: clio baseline
+cte 20231211: 24 arrays, 227.1 MB, load 0.54 s, compute 1.90 s
+[clio] 20231211 ingest 119.286112161 s (stage 118s, 623186312 B, 18 req, assimilate 979.291 ms) total 124.305452297 s rc=0
+h5 20231211: 24 arrays, 227.1 MB, load 0.12 s, compute 1.47 s
+[baseline] 20231211 fetch 157.219753841 s (623118854 B) total 163.607270545 s rc=0
+=== 20231229 (2) 18:57:02
+order: clio baseline
+cte 20231229: 24 arrays, 113.9 MB, load 0.20 s, compute 0.46 s
+[clio] 20231229 ingest 87.571467948 s (stage 87s, 327359515 B, 13 req, assimilate 400.862 ms) total 89.694680226 s rc=0
+h5 20231229: 24 arrays, 113.9 MB, load 0.08 s, compute 0.40 s
+[baseline] 20231229 fetch 215.725674403 s (327292057 B) total 219.141242220 s rc=0
+=== 20231230 (2) 19:02:10
+order: clio baseline
+cte 20231230: 24 arrays, 135.4 MB, load 0.22 s, compute 0.44 s
+[clio] 20231230 ingest 86.769441894 s (stage 86s, 387281071 B, 14 req, assimilate 301.068 ms) total 88.833147767 s rc=0
+h5 20231230: 24 arrays, 135.4 MB, load 0.08 s, compute 0.40 s
+[baseline] 20231230 fetch 89.733539953 s (387213613 B) total 93.536251998 s rc=0
+[skip] 20231231 done
+=== 20240108 (3) 19:05:13
+order: baseline clio
+h5 20240108: 24 arrays, 79.1 MB, load 0.07 s, compute 0.22 s
+[baseline] 20240108 fetch 239.350763464 s (225956918 B) total 241.964028775 s rc=0
+cte 20240108: 24 arrays, 79.1 MB, load 0.16 s, compute 0.25 s
+[clio] 20240108 ingest 69.159991699 s (stage 68s, 226024376 B, 12 req, assimilate 359.334 ms) total 70.794284404 s rc=0
+=== 20240109 (2) 19:10:26
+order: clio baseline
+cte 20240109: 24 arrays, 126.1 MB, load 0.23 s, compute 0.41 s
+[clio] 20240109 ingest 86.874361732 s (stage 86s, 358757321 B, 14 req, assimilate 448.109 ms) total 88.784411566 s rc=0
+h5 20240109: 24 arrays, 126.1 MB, load 0.09 s, compute 0.44 s
+[baseline] 20240109 fetch 95.464436024 s (358689863 B) total 99.250008882 s rc=0
+=== 20240113 (2) 19:13:34
+order: clio baseline
+cte 20240113: 24 arrays, 58.0 MB, load 0.12 s, compute 0.21 s
+[clio] 20240113 ingest 80.740721619 s (stage 80s, 167595370 B, 11 req, assimilate 200.753 ms) total 82.335058754 s rc=0
+h5 20240113: 24 arrays, 58.0 MB, load 0.06 s, compute 0.20 s
+[baseline] 20240113 fetch 88.929736130 s (167527912 B) total 91.184907547 s rc=0
+=== finished 19:16:28
+=== 20230901 (1) 19:17:26
+order: baseline clio
+h5 20230901: 19 arrays, 367.8 MB, load 0.27 s, compute 1.21 s
+[baseline] 20230901 fetch 104.761690103 s (255157985 B) total 111.813096124 s rc=0
+[runtime] starting (file tier)
+runtime up after 1s
+cte 20230901: 19 arrays, 367.8 MB, load 0.38 s, compute 1.24 s
+[clio] 20230901 ingest 46.152348726 s (stage 44s, 255225443 B, 12 req, assimilate 1221.45 ms) total 49.018134251 s rc=0
+=== finished 19:20:10

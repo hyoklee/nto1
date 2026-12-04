@@ -1,0 +1,13 @@
+name: para_handcycling_verify_20231231
+transfers:
+  - src: https://zenodo.org/records/23168228/files/20231231.zip?download=1
+    dst: iowarp::handcycling/20231231
+    format: hdf5
+    dataset_filter:
+      include_patterns:
+        - "*.zip/*.h5"
+        - "*.zip/*.mat"
+        - "hdf5:*/t"
+        - "hdf5:*/vEng"
+      exclude_patterns:
+        - "hdf5:*/v[1-6]/*"

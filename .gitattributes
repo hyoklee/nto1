@@ -1,0 +1,6 @@
+# scripts run under WSL/Linux from this checkout: keep LF on Windows too
+*.sh text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.m text eol=lf
+*.pdf binary
